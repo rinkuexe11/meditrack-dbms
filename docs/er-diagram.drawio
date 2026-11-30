@@ -1,0 +1,85 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="H9wzalVwhs8LXFbn9Iyr">
+    <mxGraphModel dx="1876" dy="1028" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SOb0smq0JrIhLiPDjI32-12" edge="1" parent="1" source="SOb0smq0JrIhLiPDjI32-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="SOb0smq0JrIhLiPDjI32-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SOb0smq0JrIhLiPDjI32-27" connectable="0" parent="SOb0smq0JrIhLiPDjI32-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1:N" vertex="1">
+          <mxGeometry relative="1" x="-0.0227" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SOb0smq0JrIhLiPDjI32-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;DEPARTMENT&lt;/div&gt;&lt;div&gt;----------------&lt;/div&gt;&lt;div&gt;dept_id (PK)&lt;/div&gt;&lt;div&gt;dept_name&lt;/div&gt;&lt;div&gt;floor_no&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="150" x="70" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="SOb0smq0JrIhLiPDjI32-17" edge="1" parent="1" source="SOb0smq0JrIhLiPDjI32-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="660" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SOb0smq0JrIhLiPDjI32-30" connectable="0" parent="SOb0smq0JrIhLiPDjI32-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1:0..1" vertex="1">
+          <mxGeometry relative="1" x="0.1183" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SOb0smq0JrIhLiPDjI32-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;APPOINTMENT&lt;/div&gt;&lt;div&gt;----------------&lt;/div&gt;&lt;div&gt;appointment_id (PK)&lt;/div&gt;&lt;div&gt;patient_id (FK)&lt;/div&gt;&lt;div&gt;doctor_id (FK)&lt;/div&gt;&lt;div&gt;appointment_date&lt;/div&gt;&lt;div&gt;appointment_time&lt;/div&gt;&lt;div&gt;status&lt;/div&gt;&lt;div&gt;reason&lt;/div&gt;" vertex="1">
+          <mxGeometry height="155" width="160" x="370" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="SOb0smq0JrIhLiPDjI32-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;BILLING&lt;/div&gt;&lt;div&gt;----------------&lt;/div&gt;&lt;div&gt;bill_id (PK)&lt;/div&gt;&lt;div&gt;appointment_id (FK)&lt;/div&gt;&lt;div&gt;consultation_charge&lt;/div&gt;&lt;div&gt;medicine_charge&lt;/div&gt;&lt;div&gt;total_amount&lt;/div&gt;&lt;div&gt;payment_status&lt;/div&gt;&lt;div&gt;payment_date&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="130" x="600" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="SOb0smq0JrIhLiPDjI32-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;PATIENT&lt;/div&gt;&lt;div&gt;----------------&lt;/div&gt;&lt;div&gt;patient_id (PK)&lt;/div&gt;&lt;div&gt;full_name&lt;/div&gt;&lt;div&gt;gender&lt;/div&gt;&lt;div&gt;date_of_birth&lt;/div&gt;&lt;div&gt;phone&lt;/div&gt;&lt;div&gt;city&lt;/div&gt;&lt;div&gt;blood_group&lt;/div&gt;&lt;div&gt;registered_on&lt;/div&gt;" vertex="1">
+          <mxGeometry height="155" width="150" x="310" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="SOb0smq0JrIhLiPDjI32-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;MEDICINE&lt;/div&gt;&lt;div&gt;----------------&lt;/div&gt;&lt;div&gt;medicine_id (PK)&lt;/div&gt;&lt;div&gt;medicine_name&lt;/div&gt;&lt;div&gt;unit_price&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="130" x="390" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="SOb0smq0JrIhLiPDjI32-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;DOCTOR&lt;/div&gt;&lt;div&gt;----------------&lt;/div&gt;&lt;div&gt;doctor_id (PK)&lt;/div&gt;&lt;div&gt;doctor_name&lt;/div&gt;&lt;div&gt;specialization&lt;/div&gt;&lt;div&gt;phone&lt;/div&gt;&lt;div&gt;consultation_fee&lt;/div&gt;&lt;div&gt;dept_id (FK)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="145" width="160" x="65" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="SOb0smq0JrIhLiPDjI32-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;PRESCRIPTION&lt;/div&gt;&lt;div&gt;----------------&lt;/div&gt;&lt;div&gt;appointment_id (PK, FK)&lt;/div&gt;&lt;div&gt;medicine_id (PK, FK)&lt;/div&gt;&lt;div&gt;dosage&lt;/div&gt;&lt;div&gt;days&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="150" x="65" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="SOb0smq0JrIhLiPDjI32-19" edge="1" parent="1" source="SOb0smq0JrIhLiPDjI32-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.617;entryY=-0.007;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="SOb0smq0JrIhLiPDjI32-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SOb0smq0JrIhLiPDjI32-28" connectable="0" parent="SOb0smq0JrIhLiPDjI32-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1:N" vertex="1">
+          <mxGeometry relative="1" x="0.0109" y="4" as="geometry">
+            <mxPoint y="5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SOb0smq0JrIhLiPDjI32-20" edge="1" parent="1" source="SOb0smq0JrIhLiPDjI32-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.016;entryY=0.616;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="SOb0smq0JrIhLiPDjI32-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SOb0smq0JrIhLiPDjI32-29" connectable="0" parent="SOb0smq0JrIhLiPDjI32-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1:N" vertex="1">
+          <mxGeometry relative="1" x="0.0114" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SOb0smq0JrIhLiPDjI32-21" edge="1" parent="1" source="SOb0smq0JrIhLiPDjI32-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.664;entryY=-0.003;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="SOb0smq0JrIhLiPDjI32-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="164.6" y="530" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SOb0smq0JrIhLiPDjI32-31" connectable="0" parent="SOb0smq0JrIhLiPDjI32-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1:N" vertex="1">
+          <mxGeometry relative="1" x="0.0008" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SOb0smq0JrIhLiPDjI32-23" edge="1" parent="1" source="SOb0smq0JrIhLiPDjI32-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.996;entryY=0.662;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="SOb0smq0JrIhLiPDjI32-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SOb0smq0JrIhLiPDjI32-32" connectable="0" parent="SOb0smq0JrIhLiPDjI32-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1:N" vertex="1">
+          <mxGeometry relative="1" x="-0.0076" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
