@@ -9,7 +9,8 @@ export const pool = mysql.createPool({
   waitForConnections: true,
   connectionLimit: 10,
   decimalNumbers: true,
-  dateStrings: true
+  dateStrings: true,
+  allowPublicKeyRetrieval: true
 });
 
 // Helps us handle errors in async routes

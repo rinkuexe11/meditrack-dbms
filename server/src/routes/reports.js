@@ -33,7 +33,8 @@ const REPORTS = {
       WHEN age < 13 THEN 'Child (0-12)'
       WHEN age < 40 THEN 'Adult (13-39)'
       WHEN age < 60 THEN 'Middle (40-59)'
-      ELSE 'Senior (60+) END AS age_group,
+      ELSE 'Senior (60+)'
+       END AS age_group,
       COUNT(*) AS appointments
     FROM (
       SELECT TIMESTAMPDIFF(YEAR, p.date_of_birth, CURDATE()) AS age
